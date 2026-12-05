@@ -1,3 +1,2 @@
-解题思路：根据要求将所需的文件添加到add_executable中，通过cmake同时编译运行所需的文件。
-问题：分不清CMakeLists到底位于那个目录之下，捋不清与子目录的关系。
-可以用vsc快速提交
+通过‘add_library' 分别创建`core_lib`、`stats_lib`、`io_lib` 三个静态库，`stats_lib`、`io_lib`与静态库`core_lib`相互依赖，使用`target_link_libraries()`表示出其依赖关系。使用add_executable构建‘analyzer’     ‘validator’两个可执行程序。使用`target_link_libraries()`将‘analyzer’与`stats_lib`、`io_lib`联系，使用`target_link_libraries()`将‘validator’与`io_lib`联系。
+问题：不清楚为什么在build目录下不能直接运行‘analyzer’与‘validator’

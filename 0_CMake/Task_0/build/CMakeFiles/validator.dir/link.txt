@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/validator.dir/apps/validator/main.cpp.o -o validator  libio_lib.a libcore_lib.a 

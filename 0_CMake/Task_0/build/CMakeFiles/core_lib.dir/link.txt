@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcore_lib.a CMakeFiles/core_lib.dir/modules/core/src/point.cpp.o CMakeFiles/core_lib.dir/modules/core/src/vec_math.cpp.o
+/usr/bin/ranlib libcore_lib.a

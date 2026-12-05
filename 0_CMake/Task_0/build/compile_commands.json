@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/core_lib.dir/modules/core/src/point.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/core/src/point.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/core/src/point.cpp",
+  "output": "CMakeFiles/core_lib.dir/modules/core/src/point.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/core_lib.dir/modules/core/src/vec_math.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/core/src/vec_math.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/core/src/vec_math.cpp",
+  "output": "CMakeFiles/core_lib.dir/modules/core/src/vec_math.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/io_lib.dir/modules/io/src/loader.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/io/src/loader.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/io/src/loader.cpp",
+  "output": "CMakeFiles/io_lib.dir/modules/io/src/loader.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/io_lib.dir/modules/io/src/printer.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/io/src/printer.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/io/src/printer.cpp",
+  "output": "CMakeFiles/io_lib.dir/modules/io/src/printer.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/stats_lib.dir/modules/stats/src/bounding_box.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/stats/src/bounding_box.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/stats/src/bounding_box.cpp",
+  "output": "CMakeFiles/stats_lib.dir/modules/stats/src/bounding_box.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/stats_lib.dir/modules/stats/src/summary.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/stats/src/summary.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/modules/stats/src/summary.cpp",
+  "output": "CMakeFiles/stats_lib.dir/modules/stats/src/summary.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/analyzer.dir/apps/analyzer/main.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/apps/analyzer/main.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/apps/analyzer/main.cpp",
+  "output": "CMakeFiles/analyzer.dir/apps/analyzer/main.cpp.o"
+},
+{
+  "directory": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/validator.dir/apps/validator/main.cpp.o -c /home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/apps/validator/main.cpp",
+  "file": "/home/yue/coding/yuezhiwei-Homework/0_CMake/Task_0/apps/validator/main.cpp",
+  "output": "CMakeFiles/validator.dir/apps/validator/main.cpp.o"
+}
+]

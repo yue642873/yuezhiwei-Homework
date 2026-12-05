@@ -1,0 +1,2 @@
+/usr/bin/ar qc libstats_lib.a CMakeFiles/stats_lib.dir/modules/stats/src/bounding_box.cpp.o CMakeFiles/stats_lib.dir/modules/stats/src/summary.cpp.o
+/usr/bin/ranlib libstats_lib.a

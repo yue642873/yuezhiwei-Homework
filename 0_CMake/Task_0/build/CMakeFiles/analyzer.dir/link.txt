@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/analyzer.dir/apps/analyzer/main.cpp.o -o analyzer  libio_lib.a libstats_lib.a libcore_lib.a 
