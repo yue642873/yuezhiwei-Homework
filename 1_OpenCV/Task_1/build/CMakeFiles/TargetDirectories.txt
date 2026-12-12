@@ -1,0 +1,4 @@
+/home/yue/coding/yuezhiwei-Homework/1_OpenCV/Task_1/build/CMakeFiles/Task_1.dir
+/home/yue/coding/yuezhiwei-Homework/1_OpenCV/Task_1/build/CMakeFiles/Task_2.dir
+/home/yue/coding/yuezhiwei-Homework/1_OpenCV/Task_1/build/CMakeFiles/edit_cache.dir
+/home/yue/coding/yuezhiwei-Homework/1_OpenCV/Task_1/build/CMakeFiles/rebuild_cache.dir
