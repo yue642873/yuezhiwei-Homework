@@ -21,6 +21,7 @@ struct Light
     float h;
     double distance;
     Point2f center;
+    int flag = 1;
 };
 
 
@@ -150,6 +151,7 @@ void DrawContour(Mat& img, vector<Light>& lights)
     {
         for(int j = i+1; j<lights.size(); j++)
         {
+            if(lights[i].flag == 0) continue;
             if(abs(lights[i].distance - lights[j].distance) > 30)
             continue;
             if(norm(lights[i].center - lights[j].center) > 5*lights[i].distance || norm(lights[i].center - lights[j].center) <0.5*lights[i].distance)
@@ -176,6 +178,7 @@ void DrawContour(Mat& img, vector<Light>& lights)
             Center.x = (lights[i].center.x + lights[j].center.x)/2;
             Center.y = (lights[i].center.y + lights[j].center.y)/2;
             circle(img,Center,4,Scalar(0, 255, 255),FILLED);
+            lights[i].flag = 0; lights[j].flag = 0;
         }
     }
 }

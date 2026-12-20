@@ -24,6 +24,7 @@ struct Light
     float h;
     double distance;
     Point2f center;
+    int flag = 1;
 };
 
 // Original color extraction and morphology parameters are retained.
@@ -161,6 +162,7 @@ static vector<vector<Point2i>> pairLights(vector<Light> lights)
     {
         for (int j = i + 1; j < static_cast<int>(lights.size()); j++)
         {
+            if(lights[i].flag == 0) continue;
             if (abs(lights[i].distance - lights[j].distance) > 30)
                 continue;
 
@@ -187,6 +189,7 @@ static vector<vector<Point2i>> pairLights(vector<Light> lights)
             corners.push_back(toPoint2i(lights[j].top));
 
             detections.push_back(corners);
+            lights[i].flag = 0;lights[j].flag = 0;
         }
     }
 
