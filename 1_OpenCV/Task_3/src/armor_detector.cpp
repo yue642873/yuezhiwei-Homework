@@ -39,13 +39,10 @@ Mat color_change(Mat img, int flag)
     }
     /*高斯模糊减少噪点*/
      GaussianBlur(mask,imgblur,Size(3,3), 2 , 0);
-     /*膨胀，形成正确的形状*/
-    Mat kernel = getStructuringElement(MORPH_RECT,Size(3,3));
-    dilate(imgblur,imgDil,kernel);
     // 闭运算：连接断裂的灯带
     Mat kernel2 = getStructuringElement(MORPH_RECT, Size(5,7));
 
-    morphologyEx(imgDil,imgEX ,MORPH_CLOSE, kernel2);
+    morphologyEx(imgblur,imgEX ,MORPH_CLOSE, kernel2);
     
     return imgEX;
 }

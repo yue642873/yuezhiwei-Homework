@@ -30,9 +30,3 @@ target_link_libraries(Task_1
     ${OpenCV_LIBS}
     armor_detector_impl
 )
-
-# 设置可执行文件输出位置
-set_target_properties(Task_1 PROPERTIES
-    RUNTIME_OUTPUT_DIRECTORY
-    ${PROJECT_BINARY_DIR}/armor_detector
-)
