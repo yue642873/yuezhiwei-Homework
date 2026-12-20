@@ -7,10 +7,10 @@
 using namespace std;
 using namespace cv;
 
-Scalar lower_red(0,90, 255);
-Scalar upper_red(34, 255, 255);
-Scalar lower_blue(75 ,90 ,255);
-Scalar upper_blue(110 ,255 ,255);
+Scalar lower_red(0,115, 255);
+Scalar upper_red(34, 210, 255);
+Scalar lower_blue(75 ,125 ,255);
+Scalar upper_blue(110 ,210 ,255);
 
 struct Light
 {
@@ -27,7 +27,7 @@ struct Light
 
 Mat color_change(Mat img, int flag)
 {
-    Mat imgHSV, mask, imgblur, imgDil, imgEX;
+    Mat imgHSV, mask, imgblur, imgDil, imgEX, imgErode;
     cvtColor(img,imgHSV,COLOR_BGR2HSV);
     if (flag == 0)
     {
@@ -39,10 +39,14 @@ Mat color_change(Mat img, int flag)
     }
     /*高斯模糊减少噪点*/
      GaussianBlur(mask,imgblur,Size(3,3), 2 , 0);
+     Mat kernel = getStructuringElement(MORPH_RECT,Size(3,3));
+    dilate(imgblur,imgDil,kernel);
+    erode(imgDil,imgErode,kernel);
+
     // 闭运算：连接断裂的灯带
     Mat kernel2 = getStructuringElement(MORPH_RECT, Size(5,7));
 
-    morphologyEx(imgblur,imgEX ,MORPH_CLOSE, kernel2);
+    morphologyEx(imgErode,imgEX ,MORPH_CLOSE, kernel2);
     
     return imgEX;
 }
@@ -149,9 +153,9 @@ void DrawContour(Mat& img, vector<Light>& lights)
         for(int j = i+1; j<lights.size(); j++)
         {
             if(lights[i].flag == 0) continue;
-            if(abs(lights[i].distance - lights[j].distance) > 30)
+            if(abs(lights[i].distance - lights[j].distance) > 50)
             continue;
-            if(norm(lights[i].center - lights[j].center) > 5*lights[i].distance || norm(lights[i].center - lights[j].center) <0.5*lights[i].distance)
+            if(norm(lights[i].center - lights[j].center) > 6*lights[i].distance || norm(lights[i].center - lights[j].center) <0.5*lights[i].distance)
             continue;
             float x = abs(lights[j].center.x - lights[i].center.x);
             float y = abs(lights[j].center.y - lights[i].center.y);
