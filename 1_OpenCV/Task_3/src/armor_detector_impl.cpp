@@ -169,7 +169,7 @@ static vector<vector<Point2i>> pairLights(vector<Light> lights)
                 continue;
 
             if (norm(lights[i].center - lights[j].center) >
-                    5 * lights[i].distance ||
+                    6 * lights[i].distance ||
                 norm(lights[i].center - lights[j].center) <
                     0.5 * lights[i].distance)
                 continue;
