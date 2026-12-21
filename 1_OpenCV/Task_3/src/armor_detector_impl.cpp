@@ -10,10 +10,10 @@ using namespace cv;
 using namespace std;
 
 // Keep the HSV thresholds from the supplied source code unchanged.
-static const Scalar lower_red(0, 90, 255);
-static const Scalar upper_red(34, 255, 255);
-static const Scalar lower_blue(75, 90, 255);
-static const Scalar upper_blue(110, 255, 255);
+static const Scalar lower_red(0, 110, 255);
+static const Scalar upper_red(34, 210, 255);
+static const Scalar lower_blue(75, 120, 255);
+static const Scalar upper_blue(110, 215, 255);
 
 struct Light
 {
@@ -30,7 +30,7 @@ struct Light
 // Original color extraction and morphology parameters are retained.
 static Mat color_change(const Mat& img, int flag)
 {
-    Mat imgHSV, mask, imgblur, imgDil, imgEX;
+    Mat imgHSV, mask, imgblur, imgDil, imgEX,imgErode;
     cvtColor(img, imgHSV, COLOR_BGR2HSV);
 
     if (flag == 0)
@@ -42,9 +42,11 @@ static Mat color_change(const Mat& img, int flag)
 
     Mat kernel = getStructuringElement(MORPH_RECT, Size(3, 3));
     dilate(imgblur, imgDil, kernel);
+     erode(imgDil,imgErode,kernel);
+
 
     Mat kernel2 = getStructuringElement(MORPH_RECT, Size(5, 7));
-    morphologyEx(imgDil, imgEX, MORPH_CLOSE, kernel2);
+    morphologyEx(imgErode, imgEX, MORPH_CLOSE, kernel2);
 
     return imgEX;
 }
@@ -163,7 +165,7 @@ static vector<vector<Point2i>> pairLights(vector<Light> lights)
         for (int j = i + 1; j < static_cast<int>(lights.size()); j++)
         {
             if(lights[i].flag == 0) continue;
-            if (abs(lights[i].distance - lights[j].distance) > 30)
+            if (abs(lights[i].distance - lights[j].distance) > 45)
                 continue;
 
             if (norm(lights[i].center - lights[j].center) >

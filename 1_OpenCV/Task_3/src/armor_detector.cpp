@@ -7,10 +7,10 @@
 using namespace std;
 using namespace cv;
 
-Scalar lower_red(0,115, 255);
+Scalar lower_red(0,110, 255);
 Scalar upper_red(34, 210, 255);
-Scalar lower_blue(75 ,125 ,255);
-Scalar upper_blue(110 ,210 ,255);
+Scalar lower_blue(75 ,120 ,255);
+Scalar upper_blue(110 ,215 ,255);
 
 struct Light
 {
@@ -153,7 +153,7 @@ void DrawContour(Mat& img, vector<Light>& lights)
         for(int j = i+1; j<lights.size(); j++)
         {
             if(lights[i].flag == 0) continue;
-            if(abs(lights[i].distance - lights[j].distance) > 50)
+            if(abs(lights[i].distance - lights[j].distance) > 45)
             continue;
             if(norm(lights[i].center - lights[j].center) > 6*lights[i].distance || norm(lights[i].center - lights[j].center) <0.5*lights[i].distance)
             continue;
